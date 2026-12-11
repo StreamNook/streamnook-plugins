@@ -1,5 +1,17 @@
 # Autopilot changes
 
+## 0.5.11 (2026-12-11)
+
+- Pause and Resume: the Right now card's Pause holds Autopilot where it is and skips nothing. Resume picks up right where it left off, in either mode.
+- Skip badge: a quiet button on the Right now card moves the badge being collected to the back of the line. Autopilot comes back to it once everything else is done.
+- Drop cards say Collect. A Collect with no channel live yet waits and starts by itself as soon as one goes live.
+- Each Pokémon ball shows its own minutes, and a ball resting until its next day says when it opens again.
+- Notices are said once per drop per day and name the reward, so the same message no longer repeats every few minutes.
+- With the next StreamNook update: while you watch a stream in the app, Autopilot steps aside if that stream earns its own drops, and keeps collecting if it doesn't. Your stream no longer takes Autopilot's minutes without earning anything.
+- New icons across the settings page.
+
+Needs StreamNook 8.9.5 or later.
+
 ## 0.5.10 (2026-12-11)
 
 - Pokémon balls: once today's minutes are in, Autopilot leaves the ball alone and says when watching counts again, instead of calling it collected after day one. It goes back to it when the next day opens.

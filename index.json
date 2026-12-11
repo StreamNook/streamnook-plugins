@@ -9,35 +9,35 @@
     {
       "id": "community.drops-farmer",
       "name": "Autopilot",
-      "version": "0.5.10",
+      "version": "0.5.11",
       "tier": "C",
       "description": "Tracks drops and channel-point progress on your followed channels in the background.",
       "homepage": "https://github.com/StreamNook/streamnook-plugins",
       "host_min": "8.9.5",
-      "released_at": "2026-12-11T16:35:38Z",
+      "released_at": "2026-12-11T19:03:52Z",
       "author": {
         "name": "StreamNook",
         "pubkey": "RWTaM2XIUzmL/AR9Ni0vr5j7eFoF3y+nlh3r3amS2K0l8i8gekYgSdca",
         "previous_pubkeys": []
       },
       "artifact": {
-        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip",
-        "sha256": "a797f2e5b1aa84049fc4b47f4782fee18f92d24fd233bea93ec80b742f40e576",
-        "size": 2028673,
-        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip.minisig"
+        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11.zip",
+        "sha256": "9eab51ea505cae88b09855a3369963aeadaa33805b7f71ab164607092a78ca2a",
+        "size": 2086794,
+        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11.zip.minisig"
       },
       "icon_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/icon.png",
       "readme_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/README.md",
       "changelog_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/CHANGELOG.md",
       "created_at": "2026-06-11T20:35:01Z",
-      "updated_at": "2026-12-11T16:35:38Z",
+      "updated_at": "2026-12-11T19:03:52Z",
       "official": true,
       "platforms": {
         "windows-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip",
-          "sha256": "a797f2e5b1aa84049fc4b47f4782fee18f92d24fd233bea93ec80b742f40e576",
-          "size": 2028673,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11.zip",
+          "sha256": "9eab51ea505cae88b09855a3369963aeadaa33805b7f71ab164607092a78ca2a",
+          "size": 2086794,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11.zip.minisig"
         }
       }
     },
