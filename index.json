@@ -9,46 +9,35 @@
     {
       "id": "community.drops-farmer",
       "name": "Autopilot",
-      "version": "0.5.9",
+      "version": "0.5.10",
       "tier": "C",
       "description": "Tracks drops and channel-point progress on your followed channels in the background.",
       "homepage": "https://github.com/StreamNook/streamnook-plugins",
       "host_min": "8.9.5",
-      "released_at": "2026-12-03T02:27:24Z",
+      "released_at": "2026-12-11T16:35:38Z",
       "author": {
         "name": "StreamNook",
         "pubkey": "RWTaM2XIUzmL/AR9Ni0vr5j7eFoF3y+nlh3r3amS2K0l8i8gekYgSdca",
         "previous_pubkeys": []
       },
       "artifact": {
-        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9.zip",
-        "sha256": "2b602784b5dd4b5f64fae5bdd117eed2dfa0c2de6552752d1e17e2715443cbb1",
-        "size": 2006383,
-        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9.zip.minisig"
+        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip",
+        "sha256": "a797f2e5b1aa84049fc4b47f4782fee18f92d24fd233bea93ec80b742f40e576",
+        "size": 2028673,
+        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip.minisig"
       },
       "icon_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/icon.png",
       "readme_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/README.md",
+      "changelog_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/CHANGELOG.md",
       "created_at": "2026-06-11T20:35:01Z",
-      "updated_at": "2026-12-03T02:27:24Z",
+      "updated_at": "2026-12-11T16:35:38Z",
       "official": true,
       "platforms": {
         "windows-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9.zip",
-          "sha256": "2b602784b5dd4b5f64fae5bdd117eed2dfa0c2de6552752d1e17e2715443cbb1",
-          "size": 2006383,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9.zip.minisig"
-        },
-        "macos-aarch64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9-macos-aarch64.zip",
-          "sha256": "e0b105495d4b9faea899bdef7bc5057babfd3aac7e9565fe1ceec2d4851473a8",
-          "size": 3714863,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9-macos-aarch64.zip.minisig"
-        },
-        "macos-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9-macos-aarch64.zip",
-          "sha256": "e0b105495d4b9faea899bdef7bc5057babfd3aac7e9565fe1ceec2d4851473a8",
-          "size": 3714863,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.9/community.drops-farmer-0.5.9-macos-aarch64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip",
+          "sha256": "a797f2e5b1aa84049fc4b47f4782fee18f92d24fd233bea93ec80b742f40e576",
+          "size": 2028673,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.10/community.drops-farmer-0.5.10.zip.minisig"
         }
       }
     },
@@ -118,6 +107,7 @@
         "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.4.6/community.ad-bypass-0.4.6-windows-x86_64.zip.minisig"
       },
       "readme_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/ad-bypass/README.md",
+      "changelog_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/ad-bypass/CHANGELOG.md",
       "created_at": "2026-06-12T01:44:09Z",
       "updated_at": "2026-12-03T02:27:24Z",
       "official": false,
