@@ -38,6 +38,18 @@
           "sha256": "9eab51ea505cae88b09855a3369963aeadaa33805b7f71ab164607092a78ca2a",
           "size": 2086794,
           "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11.zip.minisig"
+        },
+        "macos-aarch64": {
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11-macos-aarch64.zip",
+          "sha256": "0ff487c2b0991945e0b891730448a5269c09628ee6fa7e716f083f07e3355161",
+          "size": 3854723,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11-macos-aarch64.zip.minisig"
+        },
+        "macos-x86_64": {
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11-macos-aarch64.zip",
+          "sha256": "0ff487c2b0991945e0b891730448a5269c09628ee6fa7e716f083f07e3355161",
+          "size": 3854723,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.11/community.drops-farmer-0.5.11-macos-aarch64.zip.minisig"
         }
       }
     },
