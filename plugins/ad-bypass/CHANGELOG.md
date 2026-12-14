@@ -1,5 +1,13 @@
 # Ad-Free Playback changes
 
+## 0.5.0 (2026-12-14)
+
+- Cleaner settings panel in Integrations: see live blocking status and ad-break stats at a glance, with Region, Source order, custom proxies/servers, and a live Sources health check tucked inside Advanced.
+- Faster, more reliable failover: pruned 8 dead shared servers down to the 5 live ones, checks backup sources concurrently when an ad break slips through without restarting an active preroll, holds transient CDN sequence hiccups cleanly, and preserves room for your own proxy when shared servers stall. Requested by FlasH_Sr (SN-609).
+- Settings stay with the plugin: migrates your existing ad-blocking settings automatically, scores shared servers by real playback answers, and switches streams back cleanly if the plugin stops or updates.
+
+Needs StreamNook 8.10.1 or later.
+
 ## 0.4.6 (2026-12-03)
 
 - The backup stream during an ad break works on Windows. Since December 1, Twitch had been sending Ad-Free Playback empty answers when it asked for a second copy of the stream, so it fell back to removing the ads every time.

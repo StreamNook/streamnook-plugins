@@ -1,5 +1,12 @@
 # Autopilot changes
 
+## 0.5.12 (2026-12-14)
+
+- Pokémon daily swap: once a holiday evolution line reaches its daily minutes, Autopilot follows the app's order and moves to the next line you can start.
+- First-minute progress: a line whose counter reads past the day before a window opens is worked as soon as it is equipped, and the stall timer resets cleanly when switching lines.
+
+Needs StreamNook 8.9.5 or later.
+
 ## 0.5.11 (2026-12-11)
 
 - Pause and Resume: the Right now card's Pause holds Autopilot where it is and skips nothing. Resume picks up right where it left off, in either mode.
