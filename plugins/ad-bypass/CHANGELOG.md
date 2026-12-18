@@ -1,5 +1,13 @@
 # Ad-Free Playback changes
 
+## 0.5.1 (2026-12-17)
+
+- Eliminated preroll and midroll ad leaks, DCM ad slips, and settings-panel race conditions so streams stay clean through ad breaks and settings changes.
+- Declines cleanly when no proxy or relay sources are enabled, refuses subscriber-only streams instead of retrying, and falls back from embed to site playback tokens when needed.
+- Requires a clean auth peek on settings pivots and hardens the down-timer re-enable guard so streams recover smoothly without false resets.
+
+Needs StreamNook 8.10.1 or later.
+
 ## 0.5.0 (2026-12-14)
 
 - Cleaner settings panel in Integrations: see live blocking status and ad-break stats at a glance, with Region, Source order, custom proxies/servers, and a live Sources health check tucked inside Advanced.

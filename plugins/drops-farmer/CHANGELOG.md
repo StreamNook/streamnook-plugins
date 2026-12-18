@@ -1,5 +1,14 @@
 # Autopilot changes
 
+## 0.5.13 (2026-12-17)
+
+- Autopilot keeps collecting by default while you watch a stream. If you prefer Autopilot to step aside whenever the stream you are watching has drops you still need, turn on the new "Pause while watching" toggle in Autopilot settings.
+- Pokémon holiday drops and sub-balls no longer loop at 0% or stall across sibling containers: Autopilot defers untouched sibling pools while one is in progress, enforces Twitch's 2-channel watch cap cleanly, eliminates gaps when switching channels, and self-heals stalled playback.
+- Priority streamers are picked up immediately, claimed priority drops are no longer re-farmed before moving to the next priority game, the Mode switch and Status card stay in sync, and game priority/exclude lists enforce mutual exclusion cleanly.
+- Scoped stops and manual-cancel actions clear cleanly without stranding Autopilot in a latched state, and watching a stream on screen no longer doubles the stall timer.
+
+Needs StreamNook 8.9.5 or later.
+
 ## 0.5.12 (2026-12-14)
 
 - Pokémon daily swap: once a holiday evolution line reaches its daily minutes, Autopilot follows the app's order and moves to the next line you can start.

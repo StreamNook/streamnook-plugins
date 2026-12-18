@@ -9,47 +9,47 @@
     {
       "id": "community.drops-farmer",
       "name": "Autopilot",
-      "version": "0.5.12",
+      "version": "0.5.13",
       "tier": "C",
       "description": "Tracks drops and channel-point progress on your followed channels in the background.",
       "homepage": "https://github.com/StreamNook/streamnook-plugins",
       "host_min": "8.9.5",
-      "released_at": "2026-12-14T08:10:00Z",
+      "released_at": "2026-12-18T04:50:00Z",
       "author": {
         "name": "StreamNook",
         "pubkey": "RWTaM2XIUzmL/AR9Ni0vr5j7eFoF3y+nlh3r3amS2K0l8i8gekYgSdca",
         "previous_pubkeys": []
       },
       "artifact": {
-        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12.zip",
-        "sha256": "68d0ee52f395a94ac8193e9c7f8aff110a41753f88e95837dc9baea2b9c809aa",
-        "size": 2090804,
-        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12.zip.minisig"
+        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13.zip",
+        "sha256": "f78d1e4090b8819d954adf352b617d505791aa8d89ae41ce76bc166ee5049c04",
+        "size": 2112425,
+        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13.zip.minisig"
       },
       "icon_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/icon.png",
       "readme_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/README.md",
       "changelog_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/drops-farmer/CHANGELOG.md",
       "created_at": "2026-06-11T20:35:01Z",
-      "updated_at": "2026-12-14T08:10:00Z",
+      "updated_at": "2026-12-18T04:50:00Z",
       "official": true,
       "platforms": {
         "windows-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12.zip",
-          "sha256": "68d0ee52f395a94ac8193e9c7f8aff110a41753f88e95837dc9baea2b9c809aa",
-          "size": 2090804,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13.zip",
+          "sha256": "f78d1e4090b8819d954adf352b617d505791aa8d89ae41ce76bc166ee5049c04",
+          "size": 2112425,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13.zip.minisig"
         },
         "macos-aarch64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12-macos-aarch64.zip",
-          "sha256": "5f5ca66d1f1e42af752ac83b8652c24c80a5510b22c9508c40f322f3f3da998d",
-          "size": 3856332,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12-macos-aarch64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13-macos-aarch64.zip",
+          "sha256": "3cd404a2d8016bb7deb5a25782a2b0da1ef80eaa7563ebd5e63239f0ccceeedd",
+          "size": 3889950,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13-macos-aarch64.zip.minisig"
         },
         "macos-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12-macos-aarch64.zip",
-          "sha256": "5f5ca66d1f1e42af752ac83b8652c24c80a5510b22c9508c40f322f3f3da998d",
-          "size": 3856332,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.12/community.drops-farmer-0.5.12-macos-aarch64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13-macos-aarch64.zip",
+          "sha256": "3cd404a2d8016bb7deb5a25782a2b0da1ef80eaa7563ebd5e63239f0ccceeedd",
+          "size": 3889950,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/drops-farmer-v0.5.13/community.drops-farmer-0.5.13-macos-aarch64.zip.minisig"
         }
       }
     },
@@ -101,46 +101,46 @@
     {
       "id": "community.ad-bypass",
       "name": "Ad-Free Playback",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "tier": "C",
       "description": "Watch without ads. Blocks Twitch ads on streams you don't already get ad-free through Turbo or a subscription.",
       "homepage": "https://github.com/StreamNook/streamnook-plugins",
       "host_min": "8.10.1",
-      "released_at": "2026-12-14T08:10:00Z",
+      "released_at": "2026-12-18T04:50:00Z",
       "author": {
         "name": "community",
         "pubkey": "RWTwrWNuOdC0JCx8Adg29yeoFma98h3YQwjqTydbPLvIgRfchr7t2XsX",
         "previous_pubkeys": []
       },
       "artifact": {
-        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-windows-x86_64.zip",
-        "sha256": "37103ce4669feffb97abdd5935d38e31ce3c47bd5bd8f304d4a023cd729295fc",
-        "size": 2089370,
-        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-windows-x86_64.zip.minisig"
+        "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-windows-x86_64.zip",
+        "sha256": "12f6c4d66c6295dc8b54f0bfc8e7dd755845fd1945bf08ac8dc93e131ca17824",
+        "size": 2118187,
+        "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-windows-x86_64.zip.minisig"
       },
       "readme_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/ad-bypass/README.md",
       "changelog_url": "https://raw.githubusercontent.com/StreamNook/streamnook-plugins/main/plugins/ad-bypass/CHANGELOG.md",
       "created_at": "2026-06-12T01:44:09Z",
-      "updated_at": "2026-12-14T08:10:00Z",
+      "updated_at": "2026-12-18T04:50:00Z",
       "official": false,
       "platforms": {
         "windows-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-windows-x86_64.zip",
-          "sha256": "37103ce4669feffb97abdd5935d38e31ce3c47bd5bd8f304d4a023cd729295fc",
-          "size": 2089370,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-windows-x86_64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-windows-x86_64.zip",
+          "sha256": "12f6c4d66c6295dc8b54f0bfc8e7dd755845fd1945bf08ac8dc93e131ca17824",
+          "size": 2118187,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-windows-x86_64.zip.minisig"
         },
         "macos-aarch64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-macos-aarch64.zip",
-          "sha256": "68083d2da08b5843c5c07c09312a571b915b9c8058fa05b1cfa1a6feed849b9b",
-          "size": 3804265,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-macos-aarch64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-macos-aarch64.zip",
+          "sha256": "4e306dfffe1953e72dc60143a7410a85d7233adeae2a574421572fc216667c50",
+          "size": 3851404,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-macos-aarch64.zip.minisig"
         },
         "macos-x86_64": {
-          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-macos-aarch64.zip",
-          "sha256": "68083d2da08b5843c5c07c09312a571b915b9c8058fa05b1cfa1a6feed849b9b",
-          "size": 3804265,
-          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.0/community.ad-bypass-0.5.0-macos-aarch64.zip.minisig"
+          "url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-macos-aarch64.zip",
+          "sha256": "4e306dfffe1953e72dc60143a7410a85d7233adeae2a574421572fc216667c50",
+          "size": 3851404,
+          "signature_url": "https://github.com/StreamNook/streamnook-plugins/releases/download/ad-bypass-v0.5.1/community.ad-bypass-0.5.1-macos-aarch64.zip.minisig"
         }
       }
     }
